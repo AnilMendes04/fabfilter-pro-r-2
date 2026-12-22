@@ -62,3 +62,4 @@ Adopt the habit of trimming the low band decay first on every instance. It keeps
 FabFilter and Pro R 2 are trademarks of FabFilter Software Instruments. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Interface details and behavior may change between plugin versions.
 
 <!-- m:74c9e52117 -->
+
